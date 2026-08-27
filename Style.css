@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.contact-box {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: 40% 60%;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Lado esquerdo */
+
+.contact-info {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+
+    padding: 50px 40px;
+}
+
+.contact-info h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.info-item i {
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+}
+
+/* Formulário */
+
+form {
+    padding: 50px 40px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-weight: bold;
+    color: #334155;
+}
+
+.input-box {
+    position: relative;
+}
+
+.input-box i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #64748b;
+
+    transition: 0.3s;
+}
+
+.input-box input,
+.input-box textarea {
+    width: 100%;
+
+    padding: 15px 15px 15px 45px;
+
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+.input-box input:focus,
+.input-box textarea:focus {
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.input-box input:focus + i,
+.input-box textarea:focus + i {
+    color: #2563eb;
+}
+
+.textarea-box i {
+    top: 20px;
+    transform: none;
+}
+
+textarea {
+    height: 150px;
+    resize: none;
+}
+
+/* Botão */
+
+button {
+    width: 100%;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 16px;
+
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    .contact-box {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info {
+        padding: 35px 25px;
+    }
+
+    .contact-info h1 {
+        font-size: 30px;
+    }
+
+    form {
+        padding: 35px 25px;
+    }
+}
